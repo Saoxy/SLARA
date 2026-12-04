@@ -1,0 +1,30 @@
+Ablation NoTail
+Ablation NoEquity
+Ablation NoRedundancy
+Ablation NoRisk
+Ablation NoSeparation
+Sensitivity 0.5 0.0
+Sensitivity 0.5 1.0
+Sensitivity 0.5 3.0
+Sensitivity 2.0 0.0
+Sensitivity 2.0 1.0
+Sensitivity 2.0 3.0
+Sensitivity 4.0 0.0
+Sensitivity 4.0 1.0
+Sensitivity 4.0 3.0
+Budget 6 DPM
+Budget 6 SAA
+Budget 6 CVaR
+Budget 6 SLARA
+Budget 7 DPM
+Budget 7 SAA
+Budget 7 CVaR
+Budget 7 SLARA
+Budget 8 DPM
+Budget 8 SAA
+Budget 8 CVaR
+Budget 8 SLARA
+Sample size 12
+Sample size 24
+Sample size 36
+ADDITIONAL EXPERIMENTS COMPLETE
