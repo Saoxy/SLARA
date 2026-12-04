@@ -16,7 +16,6 @@ This archive accompanies *Security–Logistics Adaptive Robust Allocation: Equit
 - `data/raw/` contains the December 2025 FEMA National Risk Index snapshot for Florida and the service metadata. The exact query is in `code/download_data.py`. The snapshot covers 67 counties.
 - `data/processed/` contains the derived planning inputs, geographic boundaries, distance matrix and provenance. Demand, cost and capacity fields used by the model are planning constructs.
 - `results/training_scenarios.npz` contains the 36 enriched training scenarios. `results/test_scenarios.npz` contains 2,000 independent test scenarios. Both store demand, availability and hazard arrays. The solution archives, solver logs, run metadata and experiment CSVs document model outputs, settings and sensitivity analyses.
-- `manuscript/generated/` contains the generated LaTeX tables and numerical macros. The current manuscript's Figure 1 is supplied as `artwork/figure_01_framework.jpg`. The original plotting script also writes an earlier design of this schematic. Use the supplied artwork for Figure 1 and the plotting script for the empirical figures.
 
 ### Reproduce the experiments
 
@@ -50,7 +49,6 @@ To regenerate just the empirical figures and tables, run the last two commands a
 - `data/raw/` 存放 2025 年 12 月 Florida（佛罗里达州）的 FEMA National Risk Index（国家风险指数）数据快照及服务元数据。获取数据所用的准确查询代码位于 `code/download_data.py`。数据快照覆盖全部 67 个县。
 - `data/processed/` 存放衍生的规划输入、地理边界、距离矩阵及数据来源追溯信息。模型使用的需求、成本与容量字段属于规划模型中的构造参数。
 - `results/training_scenarios.npz` 包含经过扩充的 36 个训练情景；`results/test_scenarios.npz` 包含 2,000 个独立测试情景。两个文件均保存需求、设施可用性与灾害类型数组。解文件、求解器日志、运行元数据和实验结果 CSV 记录了模型输出、计算设置及敏感性分析结果。
-- `manuscript/generated/` 包含自动生成的 LaTeX 表格及数值宏。当前论文 Figure 1 对应的图像文件为 `artwork/figure_01_framework.jpg`。原有绘图脚本也会生成该示意图的早期版本。请使用所提供的图像文件作为 Figure 1，并使用绘图脚本生成其他实证结果图。
 
 ### 复现实验
 
