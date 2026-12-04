@@ -1,0 +1,12 @@
+{
+  "source": "FEMA National Risk Index, National_Risk_Index_Counties FeatureServer, layer NRI_Counties_Prod",
+  "service_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/National_Risk_Index_Counties/FeatureServer/0",
+  "release": "December 2025",
+  "counties": 67,
+  "population": 21506751,
+  "expected_annual_loss_usd": 8785878961.29859,
+  "distance_definition": "Great-circle distance between equal-area county centroids, EPSG:6933 to EPSG:4326",
+  "demand_unit": "1,000 risk-adjusted residents; model construct",
+  "capacity_and_cost": "Scenario parameters derived from authentic exposure fields; not observed inventories or costs",
+  "risk_multiplier_formula": "1 + 0.30*SOVI/100 + 0.20*(1-RESL/100) + 0.15*clip(log1p(EALpc)/median(log1p(EALpc))-1,-0.5,1.5)"
+}
