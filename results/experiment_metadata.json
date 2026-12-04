@@ -1,0 +1,27 @@
+{
+  "planning_seed": 12026,
+  "separation_seed": 22026,
+  "test_seed": 32026,
+  "test_scenarios": 2000,
+  "initial_scenarios": 18,
+  "separation_pool": 384,
+  "scenarios_added_per_round": 6,
+  "rounds": 3,
+  "final_training_scenarios": 36,
+  "unique_training_scenarios": 36,
+  "facilities": 7,
+  "nearest_candidates": 18,
+  "cvar_alpha": 0.95,
+  "bootstrap_replications": 500,
+  "main_time_limit_s": 240,
+  "additional_time_limit_s": 120,
+  "mip_relative_gap_tolerance": 1e-05,
+  "methods": [
+    "SLARA",
+    "DPM",
+    "RWPM",
+    "SAA",
+    "RO",
+    "CVaR"
+  ]
+}
